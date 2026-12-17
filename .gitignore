@@ -1,3 +1,4 @@
 output/
 __pychache__/
  .DS_Store/
+iristools/__pycache__/
