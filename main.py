@@ -1,10 +1,10 @@
 import os
 
-from lab_iris import iristools
+from iristools import analysis
 
 DATA_PATH = os.path.join("data", "Iris.csv")
 
 print(DATA_PATH)
-df = iristools.analysis.load_iris()
+df = analysis.load_iris(DATA_PATH)
 print(df)
-iristools.analysis.basic_analytics()
+analysis.basic_analytics(df)
