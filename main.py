@@ -1,5 +1,4 @@
 import os
-
 from iristools import analysis
 
 DATA_PATH = os.path.join("data", "Iris.csv")
