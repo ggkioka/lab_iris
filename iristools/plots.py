@@ -2,8 +2,8 @@ import matplotlib.pyplot as plt
 
 def scatter_petals(df, outpath):
     fig, ax = plt.subplots(figsize=(6, 4))
-    for species, group in df.groupby("species"):
-        ax.scatter(group["petal_length"], group["petal_width"], label=species)
+    for species, group in df.groupby("Species"):
+        ax.scatter(group["PetalLengthCm"], group["PetalWidthCm"], label=species)
     ax.set_xlabel("Petal length (cm)")
     ax.set_ylabel("Petal width (cm)")
     ax.set_title("Dimensions of petals in Iris DAtaset")
